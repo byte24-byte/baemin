@@ -1,0 +1,6 @@
+{
+  "name": "모든 것이 식지 않도록 — 배민 릴레이",
+  "description": "배달의 민족 브랜드 미션 체험 3인칭 게임. 사장님의 정성 어린 조리와 전달, 라이더의 안전한 배달까지 모든 것이 식지 않도록 이어지는 여정을 체험하세요.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
